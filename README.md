@@ -12,7 +12,9 @@
 ---
 
 ## 💼 Internship Projects
-During my internship, I worked on real business applications connected to an ERP system (**ERPNext**).
+During my internship, I worked on real business applications for a real client, connected to an ERP system (**ERPNext**).
+
+I used **Git** throughout the internship. My mentor reviewed and approved my work, then merged it into the `main` branch.
 
 **Apps you can run with demo data**
 - 🧾 **[Invoice App](https://github.com/Vladimir-Kralq/invoice-app)**: create and issue invoices, generate PDFs and record payments. *Next.js, React, TypeScript*
