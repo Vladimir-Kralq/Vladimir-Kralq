@@ -61,6 +61,8 @@ I used **Git** throughout the internship. My mentor reviewed my work and merged 
 ## 🌐 Live Projects
 - 🧘 **Maison Pilates Studio** — WordPress website built and configured for a real client  
   🔗 [maisonpilates.eu](https://maisonpilates.eu)
+- 🍽️ **Restaurant Quinoa** — website with a digital menu, designed and built for a restaurant in Plovdiv  
+  🔗 [kinoa.eu](https://kinoa.eu)
 
 ---
 
