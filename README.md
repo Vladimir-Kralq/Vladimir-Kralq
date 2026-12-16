@@ -1,7 +1,7 @@
 # Hello, I'm Vladimir 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=1600&pause=700&color=00D1FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Vladimir+%F0%9F%91%8B;Software+Technologies+%26+Design+Student;Junior+Web+Developer;React%2C+Next.js%2C+TypeScript+and+Flutter;Always+Learning+and+Improving" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=1600&pause=700&color=00D1FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Vladimir+%F0%9F%91%8B;Software+Technologies+%26+Design+Student;Web+Developer;React%2C+Next.js%2C+TypeScript+and+Flutter;Always+Learning+and+Improving" alt="Typing SVG" />
 </p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2?style=social&logo=linkedin)](https://www.linkedin.com/in/vladimirdjovanov)
